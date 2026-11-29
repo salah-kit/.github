@@ -1,0 +1,5 @@
+# The Sponsor button on salah-kit's repositories. GitHub reads this file, in this folder of
+# salah-kit/.github, for every repository in the organization that has no FUNDING.yml of its
+# own; each repository's Sponsorships setting must be on for the button to show. Apps carry
+# no funding links (STANDARD.md, Apps).
+buy_me_a_coffee: omar.hanafy

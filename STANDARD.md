@@ -46,7 +46,7 @@ Start each of these from `templates/`, which `salah-kit/.github` also publishes.
 - `.gitignore`, starting from `templates/gitignore`.
 - `.github/workflows/ci.yml`, plus `docs.yml` in packages and `site.yml` in an app with a website.
 
-The code of conduct, security policy, support page, funding file (`FUNDING.yml`), issue templates and pull-request template live once, in `salah-kit/.github`. Repos don't copy them.
+The code of conduct, security policy, support page, funding file (`.github/FUNDING.yml`), issue templates and pull-request template live once, in `salah-kit/.github`. Repos don't copy them.
 
 ## Swift
 
@@ -122,7 +122,7 @@ A job that can't run on hosted runners, for example because a simulator runtime 
   - Dynamic Type is supported wherever the platform allows;
   - colors pass SalahUI's `ContrastCheck`.
 - Bundled media needs clear redistribution rights, recorded in NOTICE.
-- Apps carry no funding links or requests for money, and neither do the support and privacy pages that App Review reads: an App Store app can't point people to ways of paying other than in-app purchase ([App Review Guidelines 3.1.1](https://developer.apple.com/app-store/review/guidelines/#in-app-purchase)). Funding links go in `FUNDING.yml` and on an app website's home page.
+- Apps carry no donation, sponsor or tip links that lead outside in-app purchase: an App Store app can't direct people to pay outside in-app purchase, except on storefronts where Apple allows it ([App Review Guidelines 3.1.1](https://developer.apple.com/app-store/review/guidelines/#in-app-purchase)). The support and privacy pages carry none either, because the apps and App Store Connect link to them. Funding links go in `.github/FUNDING.yml` and on an app website's home page.
 
 ## Labels
 
@@ -132,3 +132,4 @@ Every repo uses the same labels: `bug`, `enhancement`, `documentation`, `calcula
 
 - Public API changes to a package go through an RFC: `docs/rfcs/NNNN-title.md` in that repo, discussed in GitHub Discussions.
 - `main` is protected in every repo: no force pushes, no deletion, linear history.
+- Every repo has Sponsorships turned on in its settings, so its Sponsor button shows the links in `.github/FUNDING.yml`.

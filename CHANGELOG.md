@@ -8,8 +8,8 @@ every change is listed under Unreleased.
 
 ### Added
 
-- A Sponsor button on every repository, from the organization's `FUNDING.yml`. App builds,
-  and the support and privacy pages App Review reads, carry no funding links.
+- A Sponsor button on every repository, from `.github/FUNDING.yml`. Apps, and the support
+  and privacy pages they link to, carry no funding links that lead outside in-app purchase.
 - An App Store app's website in the standard: a home page, a support page and the privacy
   policy, published from `main` to `https://salah-kit.github.io/<Repo>/`.
 
