@@ -8,7 +8,7 @@ Every repo in the salah-kit org follows this standard, so that someone who knows
 |---|---|---|
 | SalahTimes | Prayer-time calculation: methods, high-latitude rules, Qibla | Swift package with no dependencies |
 | SalahKit | The app layer: schedules, sources, widgets, alerts, UI building blocks | Swift package that depends only on SalahTimes |
-| Salah | A macOS menu-bar app for prayer times, built on SalahKit | App |
+| Salah | A prayer app for iPhone, iPad, Mac, Apple Watch and Apple TV, built on SalahKit | App |
 | SalahStarter | The template a new prayer app starts from | App template |
 | `.github` | The org's profile page and shared community files | Meta |
 
