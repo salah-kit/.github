@@ -7,7 +7,7 @@ This policy covers every repository in the [salah-kit](https://github.com/salah-
 Report a vulnerability privately. Don't open a public issue, discussion or pull request for it.
 
 1. Open the affected repository's **Security** tab and choose **Report a vulnerability**. The form is at `https://github.com/salah-kit/<Repo>/security/advisories/new`, for example [SalahKit's](https://github.com/salah-kit/SalahKit/security/advisories/new).
-2. If that button isn't there, email omar_hanafy@icloud.com instead, with "salah-kit security" in the subject.
+2. If that button isn't there, email omar.k.hanafy@icloud.com instead, with "salah-kit security" in the subject.
 
 Include what you can:
 
