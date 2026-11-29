@@ -44,9 +44,9 @@ Start each of these from `templates/`, which `salah-kit/.github` also publishes.
 - `CONTRIBUTING.md`: how to build, test and format this repo.
 - `.swift-format`, identical in every repo: the formatter's defaults (2-space indentation, 100 columns).
 - `.gitignore`, starting from `templates/gitignore`.
-- `.github/workflows/ci.yml`, plus `docs.yml` in packages.
+- `.github/workflows/ci.yml`, plus `docs.yml` in packages and `site.yml` in an app with a website.
 
-The code of conduct, security policy, support page, issue templates and pull-request template live once, in `salah-kit/.github`. Repos don't copy them.
+The code of conduct, security policy, support page, funding file (`FUNDING.yml`), issue templates and pull-request template live once, in `salah-kit/.github`. Repos don't copy them.
 
 ## Swift
 
@@ -89,6 +89,7 @@ A job that can't run on hosted runners, for example because a simulator runtime 
   1. `xcodebuild docbuild` builds one archive per module;
   2. `xcrun docc merge` combines a multi-module package's archives into one;
   3. `xcrun docc process-archive transform-for-static-hosting --hosting-base-path <Repo>` makes the site.
+- An app on the App Store has a website that `site.yml` publishes to `https://salah-kit.github.io/<Repo>/` from `main`. It has a home page, a support page and the privacy policy, made from the app's `docs/privacy.md`. App Store Connect's Marketing, Support and Privacy Policy URLs and the app's own links name these pages, not files on GitHub.
 - The code in getting-started articles comes from tested examples, so it compiles.
 - App READMEs show screenshots that the test suite renders, not hand-made ones.
 
@@ -121,6 +122,7 @@ A job that can't run on hosted runners, for example because a simulator runtime 
   - Dynamic Type is supported wherever the platform allows;
   - colors pass SalahUI's `ContrastCheck`.
 - Bundled media needs clear redistribution rights, recorded in NOTICE.
+- Apps carry no funding links or requests for money, and neither do the support and privacy pages that App Review reads: an App Store app can't point people to ways of paying other than in-app purchase ([App Review Guidelines 3.1.1](https://developer.apple.com/app-store/review/guidelines/#in-app-purchase)). Funding links go in `FUNDING.yml` and on an app website's home page.
 
 ## Labels
 

@@ -6,8 +6,16 @@ every change is listed under Unreleased.
 
 ## [Unreleased]
 
+### Added
+
+- A Sponsor button on every repository, from the organization's `FUNDING.yml`. App builds,
+  and the support and privacy pages App Review reads, carry no funding links.
+- An App Store app's website in the standard: a home page, a support page and the privacy
+  policy, published from `main` to `https://salah-kit.github.io/<Repo>/`.
+
 ### Changed
 
+- The security policy and the code of conduct name omar.k.hanafy@icloud.com.
 - Use `com.omarkhaled.salah` for Salah across iOS, macOS and tvOS,
   `com.omarkhaled.salah.examples.<Example>` for examples, and `group.` before each
   app identifier for its App Group. Choose the permanent ID before the first TestFlight

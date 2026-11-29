@@ -7,7 +7,7 @@ These places cover every repository in the [salah-kit](https://github.com/salah-
 - **SalahTimes**, the calculation engine: its [README](https://github.com/salah-kit/SalahTimes#readme) and its documentation at <https://salah-kit.github.io/SalahTimes/>.
 - **SalahKit**, the app layer: its [README](https://github.com/salah-kit/SalahKit#readme) and its documentation at <https://salah-kit.github.io/SalahKit/>.
 - **SalahStarter**, the template for a new app: its [README](https://github.com/salah-kit/SalahStarter#readme) walks from "Use this template" to a working widget.
-- **Salah**, the macOS app: its [README](https://github.com/salah-kit/Salah#readme) covers building and using it.
+- **Salah**, the prayer app for iPhone, iPad, Mac, Apple Watch and Apple TV: its [README](https://github.com/salah-kit/Salah#readme) covers building and using it. If you use the app, its [support page](https://salah-kit.github.io/Salah/support/) says where to ask, with an email address for what you'd rather not post in public.
 
 ## Ask a question
 
