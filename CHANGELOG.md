@@ -8,6 +8,9 @@ every change is listed under Unreleased.
 
 ### Added
 
+- Two rules in the standard. A test or vector depends only on a clock change that has happened,
+  and fails if the time-zone data doesn't have it. CI pins a tool whose output it compares with
+  committed files, such as XcodeGen, by version and checksum.
 - A Sponsor button on every repository, from `.github/FUNDING.yml`. Apps carry no funding
   links that lead outside in-app purchase, and the support and privacy pages they link to
   carry none.

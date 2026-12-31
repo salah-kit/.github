@@ -68,11 +68,12 @@ The code of conduct, security policy, support page, funding file (`.github/FUNDI
   - `Vectors/README.md` documents the schema.
   - Every file carries a `schemaVersion`.
   - Every vector has an id, its inputs, the expected outputs, and a note on where the expectation comes from.
+- A test or vector that depends on a clock change uses one that has happened, and fails if the time-zone data doesn't have it. A change still to come can be cancelled, and tests run on whatever time-zone data the machine has.
 - A bug fix comes with a regression test that would have caught it.
 
 ## CI
 
-GitHub Actions run on pull requests and on pushes to `main`. Official actions are pinned to a major version.
+GitHub Actions run on pull requests and on pushes to `main`. Official actions are pinned to a major version. A tool whose output CI compares with committed files, such as XcodeGen, is pinned to one release by version and checksum, so that a new release can't fail a change that didn't touch those files.
 - **Packages:**
   - a macOS job: build and test, plus builds for every supported Apple platform;
   - a Linux job: build and test;
